@@ -9,32 +9,52 @@ const skillsData = [
   {
     title: "Languages",
     icon: <Code2 className="w-6 h-6 text-[#2563eb]" />,
-    skills: ["Java", "Go", "Python", "Rust", "SQL"]
+    skills: ["Java", "Go", "Python", "Rust", "SQL", "C/C++", "JavaScript/TypeScript"]
   },
   {
-    title: "Backend",
+    title: "Backend & APIs",
     icon: <Server className="w-6 h-6 text-[#2563eb]" />,
-    skills: ["Spring Boot", "FastAPI", "REST APIs", "Kafka", "JWT", "gRPC"]
+    skills: ["Spring Boot", "FastAPI", "REST APIs", "Kafka", "JWT", "gRPC", "OAuth2", "OpenAPI", "Spring Security", "Streaming (SSE)", "Rate Limiting", "Async Workflows"]
   },
   {
     title: "Cloud & Infrastructure",
     icon: <Database className="w-6 h-6 text-[#2563eb]" />,
-    skills: ["Docker", "Kubernetes", "Azure", "GitHub Actions", "Terraform", "Helm", "Kustomize"]
+    skills: ["Docker", "Kubernetes", "Azure", "GitHub Actions", "Terraform", "Helm", "Kustomize", "AWS", "kind", "Linux"]
   },
   {
     title: "AI Systems",
     icon: <BrainCircuit className="w-6 h-6 text-[#2563eb]" />,
-    skills: ["LLM Guardrails", "Agent Safety", "Policy Gates", "Model Artifact Security", "Evaluation Harnesses"]
+    skills: ["LLM Guardrails", "Agent Safety", "Policy Gates", "Model Artifact Security", "Evaluation Harnesses", "LLM Orchestration", "AI Agents", "RAG", "Embeddings", "Vector Search", "LoRA/QLoRA Fine-Tuning", "Detector Evaluation"]
   },
   {
-    title: "Security & Validation",
+    title: "AI Frameworks",
+    icon: <BrainCircuit className="w-6 h-6 text-[#2563eb]" />,
+    skills: ["PyTorch", "Hugging Face", "LangChain", "Ollama", "spaCy", "scikit-learn"]
+  },
+  {
+    title: "Security & Supply Chain",
     icon: <Wrench className="w-6 h-6 text-[#2563eb]" />,
-    skills: ["cosign", "Trivy", "Fuzzing", "Property-Based Testing", "k6", "Porcupine", "Fault Injection"]
+    skills: ["cosign", "Trivy", "Admission Control", "Kubernetes Admission Control", "Image-Signature Verification", "SBOM", "controller-runtime", "TLS", "RBAC"]
+  },
+  {
+    title: "AI Security",
+    icon: <BrainCircuit className="w-6 h-6 text-[#2563eb]" />,
+    skills: ["Prompt-Injection Defense", "Data-Poisoning Testing", "Guardrail Design", "PII Detection", "Adversarial Evaluation", "Agent Sandboxing", "Tenant Isolation"]
+  },
+  {
+    title: "Testing & Observability",
+    icon: <Wrench className="w-6 h-6 text-[#2563eb]" />,
+    skills: ["Fuzzing", "Property-Based Testing", "k6", "Porcupine", "Fault Injection", "Grafana", "OpenTelemetry", "Testcontainers", "envtest", "pytest", "CI/CD", "Load & Regression Testing"]
   },
   {
     title: "Datastores",
     icon: <Database className="w-6 h-6 text-[#2563eb]" />,
     skills: ["PostgreSQL", "MySQL", "SQLite", "Redis", "FAISS", "Qdrant"]
+  },
+  {
+    title: "Computer Science",
+    icon: <Code2 className="w-6 h-6 text-[#2563eb]" />,
+    skills: ["Data Structures and Algorithms", "OOP", "DBMS", "Operating Systems", "Computer Networks", "Distributed Systems", "Concurrency"]
   }
 ];
 
@@ -44,7 +64,7 @@ export function Skills() {
       <div className="container mx-auto px-6 max-w-6xl">
         <SectionHeader 
           title="Technical Skills" 
-          subtitle="Everything listed here appears in a project or internship on this page."
+          subtitle="Skills from my role-specific resumes, alongside additional tools and engineering areas."
         />
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">

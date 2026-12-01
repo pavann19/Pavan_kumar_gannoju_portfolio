@@ -2,7 +2,7 @@
 
 import { GlassCard } from "./ui/GlassCard";
 import { SectionHeader } from "./ui/SectionHeader";
-import { Send, Mail, MapPin, CheckCircle, XCircle } from "lucide-react";
+import { Send, Mail, Phone, MapPin, CheckCircle, XCircle } from "lucide-react";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { MagneticButton } from "./ui/MagneticButton";
 import { useRef, useState } from "react";
@@ -17,6 +17,7 @@ const EMAILJS_TEMPLATE_ID = "template_1uf6496";
 const EMAILJS_PUBLIC_KEY = "N4DtI3p9JrVOZRKQL";
 
 const contactLinks = [
+  { label: "+49 15510284209", href: "tel:+4915510284209", icon: <Phone className="w-5 h-5" />, external: false },
   { label: EMAIL, href: `mailto:${EMAIL}`, icon: <Mail className="w-5 h-5" />, external: false },
   { label: "linkedin.com/in/pavan-gannoju", href: LINKEDIN_URL, icon: <FaLinkedin className="w-5 h-5" />, external: true },
   { label: "github.com/pavann19", href: GITHUB_URL, icon: <FaGithub className="w-5 h-5" />, external: true }
@@ -68,7 +69,7 @@ export function Contact() {
       <div className="container mx-auto px-6 max-w-5xl">
         <SectionHeader
           title="Contact"
-          subtitle="Open to backend and platform engineering roles in India and Germany. Send a message and I'll get back to you."
+          subtitle="Open to backend and platform engineering roles in Germany. Send a message and I'll get back to you."
         />
 
         <div className="flex flex-col md:flex-row gap-12">

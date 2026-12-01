@@ -10,9 +10,9 @@ const researchPapers = [
 ];
 
 const leadershipPoints = [
-  "Set the direction for the AI workflow architecture and the team's approach to LLM safety",
-  "Ran architecture reviews that changed the design before it was built",
-  "Built the workflow pipeline and orchestration layer the team's prototypes ran on"
+  "Coordinated experiments, technical documentation and reproducible evaluation workflows",
+  "Reviewed implementation decisions and the team's approach to AI security",
+  "Built modular Python/FastAPI workflows and retrieval components for internal AI prototypes"
 ];
 
 export function ResearchLeadership() {
@@ -33,7 +33,7 @@ export function ResearchLeadership() {
               <h3 className="text-2xl font-bold text-[#0f172a]">AI Security Research</h3>
             </div>
             <p className="text-[#475569] leading-relaxed mb-6">
-              At Prodigal AI I defined the research direction on two problems the team ran into, and wrote a paper on each. Both papers are currently unpublished.
+              At Prodigal AI, I helped define research protocols, implemented and ran experiments, and contributed findings to confidential research manuscripts submitted for university review. The manuscripts remain unpublished.
             </p>
             <ul className="space-y-3 flex-1">
               {researchPapers.map((item) => (
@@ -62,7 +62,7 @@ export function ResearchLeadership() {
               <h3 className="text-2xl font-bold text-[#0f172a]">Engineering Leadership</h3>
             </div>
             <p className="text-[#475569] leading-relaxed mb-6">
-              Promoted from AI Intern to Research Team Lead at Prodigal AI (March – November 2025, part-time). Led a team of four, keeping research moving toward prototypes that could ship.
+              Served as an AI Intern with additional Research Team Lead responsibilities at Prodigal AI (March – November 2025, remote). Led five fellow interns, coordinating implementation, experiments and internal prototype demonstrations.
             </p>
             <ul className="space-y-3 flex-1">
               {leadershipPoints.map((item) => (
