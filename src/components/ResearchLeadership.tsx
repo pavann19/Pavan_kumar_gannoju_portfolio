@@ -33,7 +33,7 @@ export function ResearchLeadership() {
               <h3 className="text-2xl font-bold text-[#0f172a]">AI Security Research</h3>
             </div>
             <p className="text-[#475569] leading-relaxed mb-6">
-              At Prodigal AI, I helped define research protocols, implemented and ran experiments, and contributed findings to confidential research manuscripts submitted for university review. The manuscripts remain unpublished.
+              At Prodigal AI, I helped define research protocols, implemented and ran experiments, and contributed findings to confidential research manuscripts submitted for peer review. The manuscripts remain unpublished.
             </p>
             <ul className="space-y-3 flex-1">
               {researchPapers.map((item) => (
