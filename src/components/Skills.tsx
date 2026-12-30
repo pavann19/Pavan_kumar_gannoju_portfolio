@@ -19,7 +19,7 @@ const skillsData = [
   {
     title: "Cloud & Infrastructure",
     icon: <Database className="w-6 h-6 text-[#2563eb]" />,
-    skills: ["Docker", "Kubernetes", "Azure", "GitHub Actions", "Terraform", "Helm", "Kustomize", "AWS", "kind", "Linux"]
+    skills: ["Docker", "Kubernetes", "Azure", "GitHub Actions", "Terraform", "Helm", "Kustomize", "kind", "Linux"]
   },
   {
     title: "AI Systems",
@@ -44,7 +44,7 @@ const skillsData = [
   {
     title: "Testing & Observability",
     icon: <Wrench className="w-6 h-6 text-[#2563eb]" />,
-    skills: ["Fuzzing", "Property-Based Testing", "k6", "Porcupine", "Fault Injection", "Grafana", "OpenTelemetry", "Testcontainers", "envtest", "pytest", "CI/CD", "Load & Regression Testing"]
+    skills: ["Fuzzing", "Property-Based Testing", "k6", "Porcupine", "Fault Injection", "Testcontainers", "envtest", "pytest", "CI/CD", "Load & Regression Testing"]
   },
   {
     title: "Datastores",
