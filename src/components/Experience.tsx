@@ -14,7 +14,7 @@ const experiences = [
     highlights: [
       "Led five fellow interns in generative-AI security R&D, coordinating experiments, implementation reviews and reproducible evaluation workflows.",
       "Built modular Python/FastAPI backend services and retrieval pipelines for internal AI tooling; supported initial Docker/Kubernetes deployments and internal demonstrations.",
-      "Implemented and ran prompt-injection and data-poisoning experiments and contributed findings to confidential research manuscripts submitted for university review.",
+      "Implemented and ran prompt-injection and data-poisoning experiments and contributed findings to confidential research manuscripts submitted for peer review.",
       "Built a biomedical RAG prototype using E5 embeddings, FAISS and Flan-T5; fine-tuned BERT and T5 using PyTorch and Hugging Face, including LoRA/QLoRA experiments."
     ],
     proofs: [
