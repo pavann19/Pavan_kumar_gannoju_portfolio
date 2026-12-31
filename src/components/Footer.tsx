@@ -1,7 +1,7 @@
 import { Mail } from "lucide-react";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 
-const EMAIL = "pavan9542644804@gmail.com";
+const EMAIL = "pavangannoju.germany@gmail.com";
 
 export function Footer() {
   return (
