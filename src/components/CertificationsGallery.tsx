@@ -31,6 +31,13 @@ const featuredCerts: FeaturedCert[] = [
     file: "/proofs/Microsoft_Security_OS_Fundamentals.pdf"
   },
   {
+    name: "Major Certification in Artificial Intelligence",
+    issuer: "IIT Ropar",
+    detail: "With Masai and NSDC, Sep 2024 – Feb 2026",
+    icon: <BrainCircuit className="w-8 h-8 text-[#2563eb]" />,
+    file: null
+  },
+  {
     name: "AI-ML Engineer, NSQF Level 5",
     issuer: "NSDC / PMKVY",
     detail: "National skills qualification in AI and machine learning",
