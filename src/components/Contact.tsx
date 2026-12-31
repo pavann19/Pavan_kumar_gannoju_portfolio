@@ -69,7 +69,7 @@ export function Contact() {
       <div className="container mx-auto px-6 max-w-5xl">
         <SectionHeader
           title="Contact"
-          subtitle="Open to backend and platform engineering roles in Germany. Send a message and I'll get back to you."
+          subtitle="Open to Werkstudent and Praktikum roles in backend and platform engineering in Germany. Send a message and I'll get back to you."
         />
 
         <div className="flex flex-col md:flex-row gap-12">
