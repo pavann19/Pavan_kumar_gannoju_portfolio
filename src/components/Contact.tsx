@@ -8,7 +8,7 @@ import { MagneticButton } from "./ui/MagneticButton";
 import { useRef, useState } from "react";
 import emailjs from "@emailjs/browser";
 
-const EMAIL = "pavan9542644804@gmail.com";
+const EMAIL = "pavangannoju.germany@gmail.com";
 const GITHUB_URL = "https://github.com/pavann19";
 const LINKEDIN_URL = "https://www.linkedin.com/in/pavan-gannoju/";
 
